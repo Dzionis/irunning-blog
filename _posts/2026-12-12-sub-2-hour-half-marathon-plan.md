@@ -104,7 +104,7 @@ Starting over Christmas is fine. Weeks 1–3 are base weeks, and if a run slips,
 
 **Sub-2h Half Marathon** is one of 46 plans in iRunning, in the *Chase a time* group. It's a Premium plan:
 
-- **Pace bands on every quality step**, with *"Speed up"* and *"Slow down"* voice cues when you drift outside 5:36–5:46. You'll hold the band without staring at your wrist.
+- **Pace bands on every quality step**, with *"Pick up the pace"* and *"Slow down"* voice cues when you drift outside 5:36–5:46. You'll hold the band without staring at your wrist.
 - **Zone 2 alerts on easy and long runs**, so the easy pace stays easy.
 - **Missed a session?** Long-press it to do it today, move it to the next free day, or skip it. If you lose a week to illness, *Restart week* repeats it without wiping what you've logged.
 - **Apple Watch.** Every session runs phone-free with haptic taps at each change.
