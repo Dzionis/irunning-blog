@@ -9,6 +9,8 @@ image:
   height: 687
 ---
 
+> **Update, 6 December:** the 2026 race was **cancelled on the morning of the race** because of heavy rain. Parts of the course were flooded and some train lines were suspended; the organisers called it off at about 10:30, an hour and forty minutes before the start. It's the first cancellation since the race began in 1947. More in [this weekend's results]({% post_url 2026-12-07-weekend-results-cim-shanghai-singapore-fukuoka %}).
+
 Most big marathons want as many runners as the streets can hold. The **Fukuoka International Marathon** wants about 500. All of them are men, all of them have run 2:35 or faster (or the equivalent over a shorter distance), and the road closes behind anyone who drops below roughly 2:40 pace.
 
 It's one of the oldest marathons in Japan and for decades it was the race where the world's best came to end their year. On **Sunday 6 December 2026**, at ten past noon, it runs again. Here's what to know.
