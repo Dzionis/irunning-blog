@@ -4,9 +4,9 @@ description: "Agnes Ngetich won the Valencia Marathon in 2:15:31 on her debut, b
 categories: [events]
 date: 2026-12-06 18:00:00
 image:
-  path: /assets/images/blog/valencia-2026-results-hero.jpg
-  width: 1024
-  height: 687
+  path: /assets/images/blog/valencia-2012-finish.jpg
+  width: 1440
+  height: 960
 ---
 
 The Valencia Marathon set out to break the women's world record on Sunday and, for half the race, it was on. **Agnes Ngetich** and **Fotyen Tesfay** went through halfway in **1:04:55**, a few seconds inside record pace. Then the rain and a headwind arrived, the pace slipped, and the record was gone by 30 km. Ngetich won anyway, in **2:15:31** on her marathon debut.
@@ -14,8 +14,9 @@ The Valencia Marathon set out to break the women's world record on Sunday and, f
 The men's race came down to the last two kilometres. **Tesfaye Deriba** of Ethiopia broke away from Nibret Melak and won in **2:03:11**, a personal best by a minute.
 
 <figure class="post-figure photo">
-  <img src="{{ '/assets/images/blog/valencia-2026-results-hero.jpg' | relative_url }}" width="1024" height="687" loading="lazy"
-       alt="Runners in rain jackets and caps running along a wet, tree-lined avenue in a Mediterranean city on a grey morning">
+  <img src="{{ '/assets/images/blog/valencia-2012-finish.jpg' | relative_url }}" width="1440" height="960" loading="lazy"
+       alt="The blue finish carpet of the Valencia Marathon laid over the water at the City of Arts and Sciences, with crowds along the side">
+  <figcaption>The Valencia Marathon finish over the water at the City of Arts and Sciences, where Sunday's race also ended. Photo from an earlier edition (2012): Oswaldo Rubio, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via <a href="https://www.flickr.com/photos/arrozconnori/8196305439/">Flickr</a>.</figcaption>
 </figure>
 
 ## Results at a glance
